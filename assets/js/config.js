@@ -24,7 +24,7 @@ window.KIDOS_CONFIG = {
   fulfilment: [],
   // -----------------------------------------------------------------------
 
-  showReminders: true   // set to false when the details above are filled in
+  showReminders: false  // true shows orange 'to fill in' boxes where details are missing
 };
 
 /* Menu: [name, price in CAD, optional short note]. Matches the Ramadan 2027 menu. */
