@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kido's Kitchen · Homemade Egyptian Ramadan Trays in Mississauga</title>
+<meta name="description" content="Homemade Egyptian food for your iftar table in Mississauga. Khoshari, mahashy, roasts, bechamel and more. Pick your trays and send your order on WhatsApp.">
+<meta name="theme-color" content="#0e0a07">
+<link rel="canonical" href="https://kidoskitchen.store/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kido's Kitchen · Ramadan trays, made at home">
+<meta property="og:description" content="Homemade Egyptian trays for your iftar table in Mississauga. Order on WhatsApp.">
+<meta property="og:url" content="https://kidoskitchen.store/">
+<meta property="og:image" content="https://kidoskitchen.store/assets/hf/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/Gloock-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/Figtree-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FoodEstablishment","name":"Kido's Kitchen","servesCuisine":"Egyptian","areaServed":"Mississauga, Ontario","telephone":"+1-905-226-0283","url":"https://kidoskitchen.store/","sameAs":["https://instagram.com/kidos.kitchen"]}</script>
+<script>document.documentElement.className='js';if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('no-motion');</script>
+</head>
+<body>
+<div class="curtain" aria-hidden="true"><img src="assets/img/logo.png" alt=""></div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Kido's Kitchen, back to top"><img src="assets/img/logo.png" alt="" width="40" height="47"><span>Kido's Kitchen</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#table">Favourites</a><a href="#menu">Menu</a><a href="#how">How to order</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="cart-btn" type="button" data-open-cart aria-label="Open your order">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11h18l-1.6 7.2A2 2 0 0 1 17.4 20H6.6a2 2 0 0 1-2-1.8z"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+      <span class="lbl">Your order</span><span class="n" id="cart-count">0</span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero" aria-label="Introduction">
+    <div class="hero-media">
+      <picture>
+        <source media="(max-width: 760px)" srcset="assets/hf/hero_tall.webp">
+        <img src="assets/hf/hero_wide.webp" alt="An iftar table at dusk lit by brass Ramadan lanterns" width="1920" height="1080" fetchpriority="high">
+      </picture>
+    </div>
+    <div class="wrap">
+      <div class="kicker hero-in">Homemade Egyptian food &middot; Mississauga</div>
+      <h1 aria-label="Ramadan at Kido's">
+        <span class="line"><span>Ramadan</span></span>
+        <span class="line"><span><span class="it">at</span> Kido's</span></span>
+      </h1>
+      <p class="sub hero-in">Big trays cooked at home for your iftar table. Pick your dishes here and send the order straight to her WhatsApp.</p>
+      <div class="ctas hero-in">
+        <a class="btn btn-gold" href="#menu">Start your order</a>
+        <a class="btn btn-line" id="hero-wa" href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#wa"/></svg>Message on WhatsApp</a>
+      </div>
+    </div>
+    <div class="scroll-cue" aria-hidden="true">Scroll</div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true"><div class="track" id="marquee"></div></div>
+
+  <!-- ROTATING TABLE -->
+  <section class="table-sec" id="table" aria-labelledby="table-title">
+    <div class="table-stage" id="table-stage">
+      <div class="table-copy">
+        <div class="kicker">Around her table</div>
+        <h2 id="table-title">Ramadan <span class="it" style="color:var(--gold2)">favourites</span></h2>
+        <div class="dish-card" id="dish-card" aria-live="polite"></div>
+        <div class="static-plates" id="static-plates"></div>
+      </div>
+      <div class="table-visual" id="table-visual" aria-hidden="true">
+        <div class="tray"><img src="assets/hf/tray.webp" alt="" width="1200" height="1200" loading="lazy"></div>
+        <div class="ring" id="ring"></div>
+        <div class="pointer"></div>
+      </div>
+      <div class="table-progress" id="table-progress" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="story" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="story-img reveal"><img src="assets/hf/ingredients.webp" alt="Vine leaves, rice, tomatoes and spices on a wooden board" width="1000" height="1250" loading="lazy"></div>
+      <div>
+        <div class="kicker reveal">From her kitchen</div>
+        <h2 id="story-title" class="reveal">Cooked the way <span class="it">Egyptian families</span> cook for Ramadan</h2>
+        <p class="reveal">Kido's Kitchen is a home kitchen in Mississauga making the dishes the community grew up with: khoshari, mahashy rolled by hand, bechamel pasta, roasts for the whole table. You pick the trays, she cooks them for your iftar.</p>
+        <ul class="points">
+          <li class="reveal"><b>01</b><span>Cooked at home, to order</span></li>
+          <li class="reveal"><b>02</b><span>Big trays for the whole family</span></li>
+          <li class="reveal"><b>03</b><span>Order straight on WhatsApp</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu-sec" id="menu" aria-labelledby="menu-title">
+    <div class="wrap">
+      <div class="menu-head">
+        <div><div class="kicker">Ramadan 2027</div><h2 id="menu-title">The menu</h2></div>
+        <p>Tap <b style="color:var(--gold2)">Add</b> on any dish. Your order builds up as you go, and you send it to Kido's on WhatsApp at the end.</p>
+      </div>
+      <div class="info" id="info"></div>
+    </div>
+    <nav class="tabs" aria-label="Menu sections"><div class="wrap" id="tabs"></div></nav>
+    <div class="wrap" id="cats"></div>
+  </section>
+
+  <!-- HOW -->
+  <section class="how" id="how" aria-labelledby="how-title">
+    <div class="how-bg"><img src="assets/hf/lantern.webp" alt="" width="1600" height="1066" loading="lazy"></div>
+    <div class="wrap">
+      <div class="kicker">How to order</div>
+      <h2 id="how-title">Three taps to your <span class="it" style="color:var(--gold2)">iftar</span></h2>
+      <div class="steps">
+        <div class="step reveal"><b>1</b><h3>Pick your trays</h3><p>Add dishes from the menu. Change the amounts any time.</p></div>
+        <div class="step reveal"><b>2</b><h3>Add your details</h3><p>Your name, phone and the date you need it.</p></div>
+        <div class="step reveal"><b>3</b><h3>Send on WhatsApp</h3><p>Your full order opens in WhatsApp, ready to send to Kido's so she can confirm it.</p></div>
+      </div>
+      <button class="btn btn-gold" type="button" data-open-cart>Review your order</button>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="big">Kido's <span class="it">Kitchen</span></div>
+    <div class="foot-row">
+      <div><b>Order on WhatsApp</b><a id="ft-phone" href="#" target="_blank" rel="noopener"></a></div>
+      <div><b>Instagram</b><a id="ft-ig" href="#" target="_blank" rel="noopener"></a></div>
+      <div><b>Facebook</b><span id="ft-fb" style="color:var(--cream);font-weight:600"></span></div>
+      <div><b>Where</b><span id="ft-city"></span></div>
+    </div>
+    <p style="margin-top:34px;color:var(--muted);font-size:14px">Homemade Egyptian food. Prices in Canadian dollars.</p>
+  </div>
+</footer>
+
+<!-- floating order bar -->
+<div class="bar" id="bar"><div class="in">
+  <div class="meta"><small id="bar-count"></small><b id="bar-total"></b></div>
+  <button class="go" type="button" data-open-cart>Review order</button>
+</div></div>
+
+<!-- cart drawer -->
+<div class="scrim" data-close-cart></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+  <div class="drawer-head"><h2 id="drawer-title">Your order</h2><button class="x" type="button" data-close-cart aria-label="Close">&times;</button></div>
+  <div class="drawer-body">
+    <div id="cart-lines"></div>
+    <div id="checkout">
+      <h3>Your details</h3>
+      <label class="f" id="f-name"><span>Name</span><input id="name" autocomplete="name" placeholder="Your full name"><div class="e">Please add your name.</div></label>
+      <label class="f" id="f-phone"><span>Phone</span><input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(905) 000-0000"><div class="e">Please add a phone number with at least 10 digits.</div></label>
+      <div class="two">
+        <label class="f" id="f-date"><span>Date you need it</span><input id="date" type="date"><div class="e">Please pick a date.</div></label>
+        <label class="f" id="f-time"><span>Time <i>(optional)</i></span><input id="time" type="time"></label>
+      </div>
+      <div id="fulfil"></div>
+      <label class="f"><span>Notes <i>(optional)</i></span><textarea id="notes" placeholder="Allergies, extra requests, anything she should know"></textarea></label>
+    </div>
+  </div>
+  <div class="drawer-foot">
+    <button class="send" id="send" type="button"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#wa"/></svg>Send order on WhatsApp</button>
+    <p class="form-err" id="form-err"></p>
+    <p class="after" id="after">WhatsApp didn't open? <button type="button" id="copy">Copy your order</button> and send it to <span id="after-phone"></span>.</p>
+    <p class="fine">Your order goes straight to Kido's on WhatsApp so she can confirm it with you.</p>
+  </div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.7-.3-1.4-.7-2-1.3-.6-.5-1-1.1-1.4-1.8-.1-.2 0-.4.1-.5l.4-.5.3-.4v-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.7.7-1 1.6-.9 2.5.2 1.1.7 2.1 1.4 3 1.2 1.7 2.8 3 4.7 3.7.6.2 1.1.3 1.7.3.7 0 1.5-.4 1.9-1 .2-.4.3-.8.2-1.2l-.2-.2z"/></symbol>
+</svg>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/vendor/gsap.min.js" defer></script>
+<script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>
